@@ -1,4 +1,4 @@
-Sản phầm: quản lý hàng hóa nhỏ
+Sản phầm: quản lý hàng hóa nhỏ - Giúp chủ daonh nghiệp quản lý hàng hóa từ xa và tự động tính toán thu nhập cho chủ hàng không cần phải tự kiểm kê và kiểm soát hàng hóa
  
 Màu thương hiệu:
   --color-brand-600: #007DCC;
