@@ -3,11 +3,37 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-brand-600: #007DCC;
-  --color-brand-700: #0061A0;
+   /* Màu thương hiệu: xanh nước */
+   --color-brand-50:  #f0f8ff;
+   --color-brand-100: #e0f1fe;
+   --color-brand-500: #0c9beb;
+   --color-brand-600: #007dcc;
+   --color-brand-700: #0162a3;
+   --color-brand-900: #0b466f;
+ 
+    /* Màu nhấn: */
+  --color-accent-300: #fbbe59;
+  --color-accent-400: #f9a026;
+  --color-accent-500: #f37d0d;
+
+  /* Chữ và nền. Mỗi vai trò có một cặp sáng/tối để buổi 3 dùng lại */
   --color-ink: #12211d;
+  --color-ink-invert: #eaf2ee;
+  --color-muted: #5c6f69;
+  --color-muted-invert: #93a8a1;
+  --color-line: #dfe6e2;
+  --color-line-invert: #24403a;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f5f8f6;
+  --color-surface-dark: #0e1c19;
+  --color-surface-dark-alt: #14312b;
+
+/* Phông chữ. Be Vietnam Pro thiết kế riêng cho dấu tiếng Việt:
+     dấu không đè lên chữ hoa. Inter đọc tốt ở cỡ nhỏ. */
   --font-display: "Be Vietnam Pro", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
+
+/* Bo góc — một giá trị duy nhất cho mọi thẻ trong dự án */
   --radius-card: 0.875rem;
   --radius-pill: 9999px;
 }
@@ -24,4 +50,14 @@
 
 .btn-primary {
   @apply bg-brand-600 text-white hover:bg-brand-700;
+}
+
+/* Ép kích thước cố định cho logo khách hàng */
+.brand-logo-img {
+  height: 28px !important;       /* Ép chiều cao cố định 28px */
+  max-height: 28px !important;
+  width: auto !important;        /* Tự động tính chiều rộng theo đúng tỉ lệ */
+  max-width: 130px !important;   /* Giới hạn chiều rộng tối đa không bị tràn */
+  object-fit: contain !important;/* Giữ nguyên dạng logo, không bị méo */
+  display: inline-block !important;
 }

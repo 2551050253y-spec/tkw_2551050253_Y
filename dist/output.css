@@ -46,8 +46,12 @@
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
-    --color-brand-600: #007DCC;
-    --color-brand-700: #0061A0;
+    --color-brand-50:  #f0f8ff;
+   --color-brand-100: #e0f1fe;
+   --color-brand-500: #0c9beb;
+   --color-brand-600: #007dcc;
+   --color-brand-700: #0162a3;
+   --color-brand-900: #0b466f;
     --color-ink: #12211d;
     --font-display: "Be Vietnam Pro", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
@@ -632,3 +636,5 @@
     }
   }
 }
+
+
