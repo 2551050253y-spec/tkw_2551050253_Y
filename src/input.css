@@ -54,10 +54,9 @@
 
 /* Ép kích thước cố định cho logo khách hàng */
 .brand-logo-img {
-  height: 28px !important;       /* Ép chiều cao cố định 28px */
-  max-height: 28px !important;
-  width: auto !important;        /* Tự động tính chiều rộng theo đúng tỉ lệ */
-  max-width: 130px !important;   /* Giới hạn chiều rộng tối đa không bị tràn */
-  object-fit: contain !important;/* Giữ nguyên dạng logo, không bị méo */
+  height: 100px !important;        /* Ép chiều cao cố định cho tất cả logo */
+  width: auto !important;         /* Tự động tính chiều rộng theo đúng tỉ lệ ảnh */
+  max-width: 120px !important;    /* Giới hạn chiều rộng tối đa đề phòng logo quá dài */
+  object-fit: contain !important;
   display: inline-block !important;
 }
