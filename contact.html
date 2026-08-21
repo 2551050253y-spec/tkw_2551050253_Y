@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bảng giá - Hàng hóa</title>
+
+    <meta
+        name="description"
+        content="Bảng giá các gói dịch vụ quản lý hàng hóa dành cho doanh nghiệp nhỏ."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body class="bg-surface text-ink dark:bg-surface-dark dark:text-ink-invert">
+
+<a href="#main" class="sr-only focus:not-sr-only">
+    Bỏ qua đến nội dung chính
+</a>
+
+<!-- HEADER -->
+<header class="border-b border-line bg-surface dark:border-line-invert dark:bg-surface-dark">
+    <nav
+        aria-label="Điều hướng chính"
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
+    >
+        <a href="index.html" class="font-display text-xl font-bold text-brand-600">
+            LogoBrand
+        </a>
+
+        <ul class="hidden items-center gap-8 lg:flex">
+            <li>
+                <a href="index.html#tinh-nang" class="transition hover:text-brand-600">
+                    Tính năng
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#so-lieu" class="transition hover:text-brand-600">
+                    Thống kê
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#cam-nhan" class="transition hover:text-brand-600">
+                    Cảm nhận
+                </a>
+            </li>
+
+            <li>
+                <a href="pricing.html" class="font-semibold text-brand-600">
+                    Bảng giá
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#faq" class="transition hover:text-brand-600">
+                    Hỏi đáp
+                </a>
+            </li>
+        </ul>
+
+        <div class="flex items-center gap-3">
+
+            <button type="button" class="btn btn-ghost">
+                Đăng nhập
+            </button>
+
+            <a href="contact.html" class="btn btn-primary">
+                Dùng thử miễn phí
+            </a>
+
+            <button
+                type="button"
+                id="theme-toggle"
+                class="btn btn-ghost"
+                aria-label="Chuyển sang chế độ tối"
+                title="Chuyển đổi giao diện sáng/tối"
+            >
+                <span id="theme-icon">☾</span>
+            </button>
+
+            <button
+                type="button"
+                class="btn btn-ghost lg:hidden"
+                aria-label="Mở menu"
+            >
+                ☰
+            </button>
+
+        </div>
+    </nav>
+</header>
+
+
+
+<main id="main">
+
+    <!-- HERO -->
+    <section class="section text-center">
+
+        <span class="badge">
+            LIÊN HỆ
+        </span>
+
+        <h1 class="mx-auto mt-5 max-w-3xl font-display text-4xl font-bold tracking-tight sm:text-5xl">
+            Chúng tôi luôn sẵn sàng hỗ trợ bạn
+        </h1>
+
+        <p class="mx-auto mt-5 max-w-2xl text-lg text-muted">
+            Có câu hỏi về sản phẩm, bảng giá hoặc cần hỗ trợ?
+            Hãy gửi thông tin cho chúng tôi.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section pt-0">
+
+        <div class="grid gap-8 lg:grid-cols-[1.4fr_0.8fr]">
+
+            <!-- FORM -->
+            <div class="card">
+
+                <h2 class="font-display text-2xl font-bold">
+                    Gửi tin nhắn
+                </h2>
+
+                <p class="mt-2 text-muted">
+                    Điền thông tin bên dưới và chúng tôi sẽ phản hồi
+                    trong thời gian sớm nhất.
+                </p>
+
+<form id="contact-form" class="mt-8 space-y-5">
+
+    <!-- 1. HỌ VÀ TÊN -->
+    <div>
+        <label class="field-label" for="ho-ten">
+            Họ và tên
+            <span
+                class="text-red-600 dark:text-red-400"
+                aria-hidden="true"
+            >*</span>
+        </label>
+
+        <input
+            class="field-input"
+            id="ho-ten"
+            name="hoTen"
+            type="text"
+            autocomplete="name"
+            required
+            aria-describedby="ho-ten-error"
+        >
+
+        <p
+            class="field-error hidden"
+            id="ho-ten-error"
+            role="alert"
+        ></p>
+    </div>
+
+    <!-- 2. EMAIL -->
+    <div>
+        <label class="field-label" for="email">
+            Email
+            <span
+                class="text-red-600 dark:text-red-400"
+                aria-hidden="true"
+            >*</span>
+        </label>
+
+        <input
+            class="field-input"
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="example@gmail.com"
+            required
+            aria-describedby="email-error"
+        >
+
+        <p
+            class="field-error hidden"
+            id="email-error"
+            role="alert"
+        ></p>
+    </div>
+
+    <!-- 3. SỐ ĐIỆN THOẠI -->
+    <div>
+        <label class="field-label" for="dien-thoai">
+            Số điện thoại
+            <span
+                class="text-red-600 dark:text-red-400"
+                aria-hidden="true"
+            >*</span>
+        </label>
+
+        <input
+            class="field-input"
+            id="dien-thoai"
+            name="dienThoai"
+            type="tel"
+            required
+            pattern="(0|\+84)[0-9]{9}"
+            autocomplete="tel"
+            inputmode="numeric"
+            aria-describedby="dien-thoai-hint dien-thoai-error"
+        >
+
+        <p
+            class="mt-1.5 text-xs text-muted"
+            id="dien-thoai-hint"
+        >
+            Chúng tôi gọi qua số này, không nhắn tin quảng cáo.
+        </p>
+
+        <p
+            class="field-error hidden"
+            id="dien-thoai-error"
+            role="alert"
+        ></p>
+    </div>
+
+    <!-- 4. CHỦ ĐỀ -->
+    <div>
+        <label class="field-label" for="chu-de">
+            Chủ đề
+            <span
+                class="text-red-600 dark:text-red-400"
+                aria-hidden="true"
+            >*</span>
+        </label>
+
+        <select
+            class="field-input"
+            id="chu-de"
+            name="chuDe"
+            required
+        >
+            <option value="">-- Chọn chủ đề --</option>
+            <option value="tu-van">Tư vấn sản phẩm</option>
+            <option value="bang-gia">Hỏi về bảng giá</option>
+            <option value="ho-tro">Hỗ trợ kỹ thuật</option>
+            <option value="khac">Khác</option>
+        </select>
+    </div>
+
+    <!-- 5. NỘI DUNG -->
+    <div>
+        <label class="field-label" for="noi-dung">
+            Nội dung
+            <span
+                class="text-red-600 dark:text-red-400"
+                aria-hidden="true"
+            >*</span>
+        </label>
+
+        <textarea
+            class="field-input resize-y"
+            id="noi-dung"
+            name="noiDung"
+            rows="6"
+            placeholder="Nhập nội dung bạn muốn liên hệ..."
+            required
+        ></textarea>
+    </div>
+
+    <!-- 6. CHECKBOX -->
+    <div>
+        <label class="flex items-start gap-3 text-sm text-muted">
+            <input
+                id="dong-y"
+                name="dongY"
+                type="checkbox"
+                required
+                class="mt-1 h-4 w-4 accent-brand-600"
+            >
+
+            <span>
+                Tôi đồng ý để chúng tôi sử dụng thông tin trên
+                để liên hệ và tư vấn.
+                <span
+                    class="text-red-600 dark:text-red-400"
+                    aria-hidden="true"
+                >*</span>
+            </span>
+        </label>
+    </div>
+
+    <!-- THÔNG BÁO THÀNH CÔNG -->
+    <div
+        id="form-success"
+        class="hidden rounded-card border border-brand-600/30 bg-brand-50 p-4 text-sm text-brand-700 dark:bg-brand-900/20 dark:text-brand-100"
+        role="status"
+        aria-live="polite"
+    >
+        Cảm ơn bạn! Chúng tôi đã nhận được thông tin
+        và sẽ liên hệ lại sớm.
+    </div>
+
+    <!-- NÚT GỬI -->
+    <button
+        type="submit"
+        class="btn btn-primary w-full sm:w-auto"
+    >
+        Gửi liên hệ
+    </button>
+
+</form>
+
+            </div>
+
+
+            <!-- CONTACT INFO -->
+            <aside class="space-y-6">
+
+                <div class="card">
+
+                    <h2 class="font-display text-xl font-bold">
+                        Thông tin liên hệ
+                    </h2>
+
+                    <dl class="mt-6 space-y-5">
+
+                        <div>
+                            <dt class="text-sm font-semibold">
+                                Email
+                            </dt>
+
+                            <dd class="mt-1 text-sm text-muted">
+                                support@example.com
+                            </dd>
+                        </div>
+
+
+                        <div>
+                            <dt class="text-sm font-semibold">
+                                Điện thoại
+                            </dt>
+
+                            <dd class="mt-1 text-sm text-muted">
+                                0123 456 789
+                            </dd>
+                        </div>
+
+
+                        <div>
+                            <dt class="text-sm font-semibold">
+                                Thời gian hỗ trợ
+                            </dt>
+
+                            <dd class="mt-1 text-sm text-muted">
+                                Thứ 2 – Thứ 6<br>
+                                08:00 – 17:30
+                            </dd>
+                        </div>
+
+                    </dl>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span class="badge">
+                        HỖ TRỢ
+                    </span>
+
+                    <h2 class="mt-4 font-display text-xl font-bold">
+                        Cần hỗ trợ nhanh?
+                    </h2>
+
+                    <p class="mt-2 text-sm text-muted">
+                        Hãy mô tả rõ vấn đề bạn đang gặp phải để
+                        đội ngũ hỗ trợ có thể xử lý nhanh hơn.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- AFTER SUBMIT -->
+    <section
+        class="section pt-0"
+        aria-labelledby="after-submit-title"
+    >
+
+        <div class="text-center">
+
+            <span class="badge">
+                SAU KHI GỬI
+            </span>
+
+            <h2
+                id="after-submit-title"
+                class="mt-4 font-display text-3xl font-bold text-brand-600"
+            >
+                Sau khi gửi thì sao?
+            </h2>
+
+            <p class="mx-auto mt-3 max-w-2xl text-muted">
+                Quy trình xử lý yêu cầu của bạn được thực hiện qua
+                ba bước đơn giản.
+            </p>
+
+        </div>
+
+
+        <ol class="mt-10 grid gap-6 md:grid-cols-3">
+
+            <li class="card">
+
+                <span class="text-3xl font-bold text-brand-600">
+                    01
+                </span>
+
+                <h3 class="mt-5 font-display text-xl font-semibold">
+                    Tiếp nhận
+                </h3>
+
+                <p class="mt-2 text-muted">
+                    Chúng tôi nhận và kiểm tra thông tin
+                    bạn gửi qua biểu mẫu.
+                </p>
+
+            </li>
+
+
+            <li class="card">
+
+                <span class="text-3xl font-bold text-brand-600">
+                    02
+                </span>
+
+                <h3 class="mt-5 font-display text-xl font-semibold">
+                    Xử lý
+                </h3>
+
+                <p class="mt-2 text-muted">
+                    Đội ngũ hỗ trợ xác định vấn đề và
+                    chuẩn bị hướng giải quyết phù hợp.
+                </p>
+
+            </li>
+
+
+            <li class="card">
+
+                <span class="text-3xl font-bold text-brand-600">
+                    03
+                </span>
+
+                <h3 class="mt-5 font-display text-xl font-semibold">
+                    Phản hồi
+                </h3>
+
+                <p class="mt-2 text-muted">
+                    Bạn sẽ nhận được phản hồi qua email
+                    trong thời gian sớm nhất.
+                </p>
+
+            </li>
+
+        </ol>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="section pt-0">
+
+        <div class="rounded-card bg-brand-600 px-6 py-12 text-center text-white sm:px-10">
+
+            <h2 class="font-display text-3xl font-bold sm:text-4xl">
+                Bạn đã sẵn sàng quản lý kho hiệu quả hơn?
+            </h2>
+
+            <p class="mx-auto mt-4 max-w-2xl text-white/80">
+                Khám phá các tính năng và lựa chọn gói dịch vụ phù hợp
+                với doanh nghiệp của bạn.
+            </p>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+
+                <a
+                    href="pricing.html"
+                    class="btn bg-white text-brand-600 hover:bg-brand-50"
+                >
+                    Xem bảng giá
+                </a>
+
+                <a
+                    href="index.html"
+                    class="btn btn-on-brand"
+                >
+                    Về trang chủ
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t border-line bg-surface dark:border-line-invert dark:bg-surface-dark">
+
+    <div class="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div>
+            <a
+                href="index.html"
+                class="font-display text-xl font-bold text-brand-600"
+            >
+                LogoBrand
+            </a>
+
+            <p class="mt-3 text-sm text-muted">
+                Giải pháp quản lý hàng hóa dành cho doanh nghiệp nhỏ.
+            </p>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Sản phẩm
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="index.html#tinh-nang" class="hover:text-brand-600">
+                        Tính năng
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pricing.html" class="hover:text-brand-600">
+                        Bảng giá
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Hỗ trợ
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="index.html#faq" class="hover:text-brand-600">
+                        Hỏi đáp
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="hover:text-brand-600">
+                        Liên hệ
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Pháp lý
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="#" class="hover:text-brand-600">
+                        Điều khoản sử dụng
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="hover:text-brand-600">
+                        Chính sách bảo mật
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="border-t border-line dark:border-line-invert">
+
+        <div class="mx-auto max-w-6xl px-5 py-5">
+
+            <p class="text-sm text-muted">
+                © 2026 Thực Hành Thiết Kế Web. Tất cả quyền được bảo lưu.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="./js/main.js"></script>
+
+</body>
+</html>

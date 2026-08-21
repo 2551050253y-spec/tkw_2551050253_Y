@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bảng giá - Hàng hóa</title>
+
+    <meta
+        name="description"
+        content="Bảng giá các gói dịch vụ quản lý hàng hóa dành cho doanh nghiệp nhỏ."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body class="bg-surface text-ink dark:bg-surface-dark dark:text-ink-invert">
+
+<a href="#main" class="sr-only focus:not-sr-only">
+    Bỏ qua đến nội dung chính
+</a>
+
+<!-- HEADER -->
+<header class="border-b border-line bg-surface dark:border-line-invert dark:bg-surface-dark">
+    <nav
+        aria-label="Điều hướng chính"
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
+    >
+        <a href="index.html" class="font-display text-xl font-bold text-brand-600">
+            LogoBrand
+        </a>
+
+        <ul class="hidden items-center gap-8 lg:flex">
+            <li>
+                <a href="index.html#tinh-nang" class="transition hover:text-brand-600">
+                    Tính năng
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#so-lieu" class="transition hover:text-brand-600">
+                    Thống kê
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#cam-nhan" class="transition hover:text-brand-600">
+                    Cảm nhận
+                </a>
+            </li>
+
+            <li>
+                <a href="pricing.html" class="font-semibold text-brand-600">
+                    Bảng giá
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#faq" class="transition hover:text-brand-600">
+                    Hỏi đáp
+                </a>
+            </li>
+        </ul>
+
+        <div class="flex items-center gap-3">
+
+            <button type="button" class="btn btn-ghost">
+                Đăng nhập
+            </button>
+
+            <a href="contact.html" class="btn btn-primary">
+                Dùng thử miễn phí
+            </a>
+
+            <button
+                type="button"
+                id="theme-toggle"
+                class="btn btn-ghost"
+                aria-label="Chuyển sang chế độ tối"
+                title="Chuyển đổi giao diện sáng/tối"
+            >
+                <span id="theme-icon">☾</span>
+            </button>
+
+            <button
+                type="button"
+                class="btn btn-ghost lg:hidden"
+                aria-label="Mở menu"
+            >
+                ☰
+            </button>
+
+        </div>
+    </nav>
+</header>
+
+
+<main id="main">
+
+    <!-- HERO -->
+    <section class="section text-center">
+
+        <span class="badge">
+            BẢNG GIÁ
+        </span>
+
+        <h1 class="mx-auto mt-5 max-w-3xl font-display text-4xl font-bold tracking-tight sm:text-5xl">
+            Chọn gói phù hợp với doanh nghiệp của bạn
+        </h1>
+
+        <p class="mx-auto mt-5 max-w-2xl text-lg text-muted">
+            Bắt đầu quản lý hàng hóa hiệu quả hơn với các gói dịch vụ
+            linh hoạt theo nhu cầu sử dụng.
+        </p>
+
+    </section>
+
+
+    <!-- PRICING -->
+    <section
+        class="section pt-0"
+        aria-labelledby="pricing-title"
+    >
+
+        <h2 id="pricing-title" class="sr-only">
+            Các gói dịch vụ
+        </h2>
+
+        <ul class="grid gap-8 lg:grid-cols-3">
+
+            <!-- FREE -->
+            <li class="card flex flex-col">
+
+                <div>
+                    <span class="badge">
+                        Bắt đầu
+                    </span>
+
+                    <h3 class="mt-5 font-display text-2xl font-bold">
+                        Miễn phí
+                    </h3>
+
+                    <p class="mt-3 text-muted">
+                        Dành cho cá nhân hoặc doanh nghiệp mới bắt đầu.
+                    </p>
+
+                    <p class="mt-6 text-4xl font-bold text-brand-600">
+                        0đ
+                        <span class="text-base font-normal text-muted">
+                            / tháng
+                        </span>
+                    </p>
+
+                    <ul class="mt-7 space-y-3 text-sm text-muted">
+                        <li>✓ Tối đa 100 sản phẩm</li>
+                        <li>✓ 1 tài khoản quản lý</li>
+                        <li>✓ Quản lý nhập xuất kho</li>
+                        <li>✓ Báo cáo cơ bản</li>
+                    </ul>
+                </div>
+
+                <a
+                    href="contact.html"
+                    class="btn btn-ghost mt-8 w-full"
+                >
+                    Bắt đầu miễn phí
+                </a>
+
+            </li>
+
+
+            <!-- PRO -->
+            <li class="card relative flex flex-col border-brand-600">
+
+                <span class="absolute right-5 top-5 badge">
+                    Phổ biến
+                </span>
+
+                <div>
+                    <span class="badge">
+                        Chuyên nghiệp
+                    </span>
+
+                    <h3 class="mt-5 font-display text-2xl font-bold">
+                        Pro
+                    </h3>
+
+                    <p class="mt-3 text-muted">
+                        Dành cho doanh nghiệp nhỏ đang phát triển.
+                    </p>
+
+                    <p class="mt-6 text-4xl font-bold text-brand-600">
+                        499.000đ
+                        <span class="text-base font-normal text-muted">
+                            / tháng
+                        </span>
+                    </p>
+
+                    <ul class="mt-7 space-y-3 text-sm text-muted">
+                        <li>✓ Không giới hạn sản phẩm</li>
+                        <li>✓ 5 tài khoản quản lý</li>
+                        <li>✓ Báo cáo doanh thu nâng cao</li>
+                        <li>✓ Cảnh báo hàng sắp hết</li>
+                        <li>✓ Hỗ trợ ưu tiên</li>
+                    </ul>
+                </div>
+
+                <a
+                    href="contact.html"
+                    class="btn btn-primary mt-8 w-full"
+                >
+                    Chọn gói Pro
+                </a>
+
+            </li>
+
+
+            <!-- BUSINESS -->
+            <li class="card flex flex-col">
+
+                <div>
+                    <span class="badge">
+                        Doanh nghiệp
+                    </span>
+
+                    <h3 class="mt-5 font-display text-2xl font-bold">
+                        Business
+                    </h3>
+
+                    <p class="mt-3 text-muted">
+                        Dành cho doanh nghiệp có quy mô và nhu cầu lớn.
+                    </p>
+
+                    <p class="mt-6 text-4xl font-bold text-brand-600">
+                        999.000đ
+                        <span class="text-base font-normal text-muted">
+                            / tháng
+                        </span>
+                    </p>
+
+                    <ul class="mt-7 space-y-3 text-sm text-muted">
+                        <li>✓ Không giới hạn sản phẩm</li>
+                        <li>✓ Không giới hạn tài khoản</li>
+                        <li>✓ Báo cáo chuyên sâu</li>
+                        <li>✓ Phân quyền người dùng</li>
+                        <li>✓ Hỗ trợ 24/7</li>
+                    </ul>
+                </div>
+
+                <a
+                    href="contact.html"
+                    class="btn btn-ghost mt-8 w-full"
+                >
+                    Liên hệ tư vấn
+                </a>
+
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- COMPARISON -->
+    <section
+        class="section pt-0"
+        aria-labelledby="comparison-title"
+    >
+
+        <div class="text-center">
+
+            <span class="badge">
+                SO SÁNH
+            </span>
+
+            <h2
+                id="comparison-title"
+                class="mt-4 font-display text-3xl font-bold text-brand-600"
+            >
+                So sánh tính năng
+            </h2>
+
+            <p class="mx-auto mt-3 max-w-2xl text-muted">
+                Xem chi tiết những tính năng được cung cấp trong từng gói.
+            </p>
+
+        </div>
+
+
+        <div class="mt-10 overflow-x-auto rounded-card border border-line dark:border-line-invert">
+
+            <table class="min-w-[720px] w-full border-collapse text-left">
+
+                <thead>
+                    <tr class="bg-surface-alt dark:bg-surface-dark-alt">
+
+                        <th class="px-6 py-4 font-semibold">
+                            Tính năng
+                        </th>
+
+                        <th class="px-6 py-4 text-center font-semibold">
+                            Free
+                        </th>
+
+                        <th class="px-6 py-4 text-center font-semibold text-brand-600">
+                            Pro
+                        </th>
+
+                        <th class="px-6 py-4 text-center font-semibold">
+                            Business
+                        </th>
+
+                    </tr>
+                </thead>
+
+                <tbody class="divide-y divide-line dark:divide-line-invert">
+
+                    <tr>
+                        <td class="px-6 py-4">
+                            Quản lý sản phẩm
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            100
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Không giới hạn
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Không giới hạn
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="px-6 py-4">
+                            Quản lý nhập xuất kho
+                        </td>
+
+                        <td class="px-6 py-4 text-center text-brand-600">
+                            ✓
+                        </td>
+
+                        <td class="px-6 py-4 text-center text-brand-600">
+                            ✓
+                        </td>
+
+                        <td class="px-6 py-4 text-center text-brand-600">
+                            ✓
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="px-6 py-4">
+                            Báo cáo doanh thu
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Cơ bản
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Nâng cao
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Chuyên sâu
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="px-6 py-4">
+                            Cảnh báo hàng sắp hết
+                        </td>
+
+                        <td class="px-6 py-4 text-center text-brand-600">
+                            —
+                        </td>
+
+                        <td class="px-6 py-4 text-center text-brand-600">
+                            ✓
+                        </td>
+
+                        <td class="px-6 py-4 text-center text-brand-600">
+                            ✓
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="px-6 py-4">
+                            Tài khoản quản lý
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            1
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            5
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Không giới hạn
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="px-6 py-4">
+                            Phân quyền người dùng
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            —
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            —
+                        </td>
+
+                        <td class="px-6 py-4 text-center text-brand-600">
+                            ✓
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="px-6 py-4">
+                            Hỗ trợ khách hàng
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Email
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            Ưu tiên
+                        </td>
+
+                        <td class="px-6 py-4 text-center">
+                            24/7
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAYMENT FAQ -->
+    <section
+        class="section pt-0"
+        aria-labelledby="payment-faq-title"
+    >
+
+        <div class="text-center">
+
+            <span class="badge">
+                THANH TOÁN
+            </span>
+
+            <h2
+                id="payment-faq-title"
+                class="mt-4 font-display text-3xl font-bold text-brand-600"
+            >
+                Câu hỏi về thanh toán
+            </h2>
+
+        </div>
+
+
+        <ul class="mx-auto mt-10 max-w-3xl space-y-4">
+
+            <li class="card">
+                <h3 class="font-display text-lg font-semibold">
+                    Tôi có thể thanh toán bằng hình thức nào?
+                </h3>
+
+                <p class="mt-2 text-muted">
+                    Bạn có thể lựa chọn các phương thức thanh toán
+                    được hỗ trợ trong quá trình đăng ký dịch vụ.
+                </p>
+            </li>
+
+            <li class="card">
+                <h3 class="font-display text-lg font-semibold">
+                    Tôi có thể hủy gói dịch vụ bất cứ lúc nào không?
+                </h3>
+
+                <p class="mt-2 text-muted">
+                    Có. Bạn có thể hủy gia hạn và tiếp tục sử dụng
+                    dịch vụ đến hết chu kỳ thanh toán hiện tại.
+                </p>
+            </li>
+
+            <li class="card">
+                <h3 class="font-display text-lg font-semibold">
+                    Có ưu đãi khi thanh toán theo năm không?
+                </h3>
+
+                <p class="mt-2 text-muted">
+                    Có. Thanh toán theo năm giúp bạn tiết kiệm chi phí
+                    so với việc thanh toán từng tháng.
+                </p>
+            </li>
+
+            <li class="card">
+                <h3 class="font-display text-lg font-semibold">
+                    Khi nâng cấp gói thì dữ liệu có bị mất không?
+                </h3>
+
+                <p class="mt-2 text-muted">
+                    Không. Dữ liệu hiện tại của bạn vẫn được giữ nguyên
+                    khi chuyển sang gói dịch vụ mới.
+                </p>
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="section pt-0">
+
+        <div class="rounded-card bg-brand-600 px-6 py-12 text-center text-white sm:px-10">
+
+            <h2 class="font-display text-3xl font-bold sm:text-4xl">
+                Sẵn sàng bắt đầu?
+            </h2>
+
+            <p class="mx-auto mt-4 max-w-2xl text-white/80">
+                Chọn gói phù hợp và bắt đầu quản lý hàng hóa hiệu quả hơn.
+            </p>
+
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+
+                <a
+                    href="contact.html"
+                    class="btn bg-white text-brand-600 hover:bg-brand-50"
+                >
+                    Dùng thử miễn phí
+                </a>
+
+                <a
+                    href="contact.html"
+                    class="btn btn-on-brand"
+                >
+                    Liên hệ tư vấn
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="border-t border-line bg-surface dark:border-line-invert dark:bg-surface-dark">
+
+    <div class="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div>
+            <a
+                href="index.html"
+                class="font-display text-xl font-bold text-brand-600"
+            >
+                LogoBrand
+            </a>
+
+            <p class="mt-3 text-sm text-muted">
+                Giải pháp quản lý hàng hóa dành cho doanh nghiệp nhỏ.
+            </p>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Sản phẩm
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="index.html#tinh-nang" class="hover:text-brand-600">
+                        Tính năng
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pricing.html" class="hover:text-brand-600">
+                        Bảng giá
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Hỗ trợ
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="index.html#faq" class="hover:text-brand-600">
+                        Hỏi đáp
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="hover:text-brand-600">
+                        Liên hệ
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Pháp lý
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="#" class="hover:text-brand-600">
+                        Điều khoản sử dụng
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="hover:text-brand-600">
+                        Chính sách bảo mật
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="border-t border-line dark:border-line-invert">
+
+        <div class="mx-auto max-w-6xl px-5 py-5">
+
+            <p class="text-sm text-muted">
+                © 2026 Thực Hành Thiết Kế Web. Tất cả quyền được bảo lưu.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="./js/main.js"></script>
+
+</body>
+</html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vn">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,43 +10,89 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./dist/output.css">
 </head>
-<body>
+<body class="bg-surface text-ink dark:bg-surface-dark dark:text-ink-invert">
 <a href="#main" class="sr-only focus:not-sr-only">Bỏ qua đến nội dung chính</a>
 
     <!-- 1. NAVBAR -->
-    <header class="border-b border-gray-100">
-        <nav aria-label="Điều hướng chính" class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-            <a href="#" class="font-display text-xl font-bold text-brand-600">LogoBrand</a>
-            
-            <ul class="hidden items-center gap-8 md:flex">
-                <li><a href="#tinh-nang" class="hover:text-brand-600">Tính năng</a></li>
-                <li><a href="#so-lieu" class="hover:text-brand-600">Thống kê</a></li>
-                <li><a href="#cam-nhan" class="hover:text-brand-600">Cảm nhận</a></li>
-                <li><a href="#bang-gia" class="hover:text-brand-600">Bảng giá</a></li>
-                <li><a href="#faq" class="hover:text-brand-600">Hỏi đáp</a></li>
-            </ul>
+   <header class="border-b border-line bg-surface dark:border-line-invert dark:bg-surface-dark">
+    <nav
+        aria-label="Điều hướng chính"
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
+    >
+        <a href="#" class="font-display text-xl font-bold text-brand-600">
+            LogoBrand
+        </a>
 
-            <div class="flex items-center gap-3">
-                <button type="button" class="btn hover:bg-gray-100">Đăng nhập</button>
-                <button type="button" class="btn btn-primary">Dùng thử miễn phí</button>
-            </div>
-        </nav>
-    </header>
+        <!-- Menu desktop -->
+        <ul class="hidden items-center gap-8 lg:flex">
+            <li>
+                <a href="#tinh-nang" class="transition hover:text-brand-600">
+                    Tính năng
+                </a>
+            </li>
+            <li>
+                <a href="#so-lieu" class="transition hover:text-brand-600">
+                    Thống kê
+                </a>
+            </li>
+            <li>
+                <a href="#cam-nhan" class="transition hover:text-brand-600">
+                    Cảm nhận
+                </a>
+            </li>
+            <li>
+                <a href="banggia.html" class="transition hover:text-brand-600">
+                    Bảng giá
+                </a>
+            </li>
+            <li>
+                <a href="#faq" class="transition hover:text-brand-600">
+                    Hỏi đáp
+                </a>
+            </li>
+        </ul>
 
-    <main id="main">
+        <div class="flex items-center gap-3">
+            <button type="button" class="btn btn-ghost">
+                Đăng nhập
+            </button>
 
+            <button type="button" class="btn btn-primary">
+                Dùng thử miễn phí
+            </button>
+
+            <button
+    type="button"
+    id="theme-toggle"
+    class="btn btn-ghost"
+    aria-label="Chuyển sang chế độ tối"
+    title="Chuyển đổi giao diện sáng/tối"
+>
+    <span id="theme-icon">☾</span>
+</button>
+
+          <button
+    type="button"
+    class="btn btn-ghost lg:hidden"
+    aria-label="Mở menu"
+>
+    ☰
+</button>
+        </div>
+    </nav>
+</header>
         <!-- 2. HERO (Grid 2 cột mobile-first: 1 cột mặc định, 2 cột từ lg trở lên) -->
         <section class="section grid items-center gap-14 lg:grid-cols-2 lg:gap-16" aria-labelledby="hero-title">
             <div class="space-y-6">
                 <h1 id="hero-title" class="font-display text-4xl font-bold tracking-tight lg:text-5xl">
                     Giải pháp quản lý hàng hóa toàn diện cho doanh nghiệp
                 </h1>
-                <p class="text-lg text-gray-600">
+                <p  class="text-lg text-muted">
                     Tối ưu hóa quy trình tồn kho, theo dõi đơn hàng thời gian thực và tăng doanh thu hiệu quả.
                 </p>
                 <div class="flex flex-wrap items-center gap-4 pt-2">
                     <button type="button" class="btn btn-primary">Bắt đầu ngay</button>
-                    <a href="#tinh-nang" class="btn border border-gray-300 hover:bg-gray-50">Tìm hiểu thêm</a>
+         <a href="#tinh-nang" class="btn btn-ghost">Tìm hiểu thêm</a>
                 </div>
             </div>
             <div>
@@ -60,140 +106,371 @@
                 Được tin dùng bởi hơn 500+ doanh nghiệp
             </h2>
             <ul class="flex flex-wrap items-center justify-between gap-6">
-                <li class="flex items-center justify-center"><img class="brand-logo-img" src="https://inviva.vn/wp-content/uploads/2026/04/logo-vingroup-vector-thumbnail.jpg" alt="logo công ty A"></li>
-                <li class="flex items-center justify-center"><img class="brand-logo-img" src="https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Black.png" alt="Logo Chuỗi cửa hàng C"></li>
-                <li class="flex items-center justify-center"><img class="brand-logo-img" src="https://static.vecteezy.com/system/resources/thumbnails/018/930/574/small_2x/tiktok-logo-tikok-icon-transparent-tikok-app-logo-free-png.png" alt="Logo Doanh nghiệp D"></li>
+                <li class="flex items-center justify-center"><img  class="brand-logo-img " src="https://inviva.vn/wp-content/uploads/2026/04/logo-vingroup-vector-thumbnail.jpg" alt="logo công ty A"></li>
+                <li class="flex items-center justify-center"><img  class="brand-logo-img " src="https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Black.png" alt="Logo Chuỗi cửa hàng C"></li>
+                <li class="flex items-center justify-center"><img class="brand-logo-img " src="https://static.vecteezy.com/system/resources/thumbnails/018/930/574/small_2x/tiktok-logo-tikok-icon-transparent-tikok-app-logo-free-png.png" alt="Logo Doanh nghiệp D"></li>
             </ul>
         </section>
 
         <!-- 4. TÍNH NĂNG -->
            <section id="tinh-nang" class="section" aria-labelledby="tinh-nang-title">
             <h2 id="tinh-nang-title" class="font-display text-3xl font-bold uppercase text-brand-600 text-center">Tính năng nổi bật</h2>
-            <ul class="mt-12 grid gap-8 md:grid-cols-3">
-                <li class="rounded-card border border-gray-100 p-6 shadow-sm">
+            <ul class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                <li class="card">
                     <h3 class="font-display text-xl font-semibold">Quản lý tồn kho thông minh</h3>
-                    <p class="mt-2 text-gray-600">Tự động cập nhật số lượng xuất nhập tồn theo thời gian thực.</p>
+                    <p class="mt-2 text-muted">Tự động cập nhật số lượng xuất nhập tồn theo thời gian thực.</p>
                 </li>
-                <li class="rounded-card border border-gray-100 p-6 shadow-sm">
+                <li class="card">
                     <h3 class="font-display text-xl font-semibold">Báo cáo doanh thu tự động</h3>
-                    <p class="mt-2 text-gray-600">Hệ thống tự động biểu diễn biểu đồ doanh số chi tiết theo ngày, tuần, tháng.</p>
+                    <p class="mt-2 text-muted">Hệ thống tự động biểu diễn biểu đồ doanh số chi tiết theo ngày, tuần, tháng.</p>
                 </li>
-                <li class="rounded-card border border-gray-100 p-6 shadow-sm">
+                <li class="card"> 
                     <h3 class="font-display text-xl font-semibold">Cảnh báo hàng sắp hết</h3>
-                    <p class="mt-2 text-gray-600">Gửi thông báo tức thì khi sản phẩm chạm ngưỡng tối thiểu trong kho.</p>
+                    <p class="mt-2 text-muted">Gửi thông báo tức thì khi sản phẩm chạm ngưỡng tối thiểu trong kho.</p>
                 </li>
             </ul>
         </section>
 
         <!-- 5. SỐ LIỆU -->
-        <section >
-            <h2>Những con số ấn tượng</h2>
-            <ul >
-                <li>
-                    <h3 >99.9%</h3>
-                    <p >Độ chính xác tồn kho</p>
-                </li>
-                <li>
-                    <h3>10,000+</h3>
-                    <p >Đơn hàng xử lý mỗi ngày</p>
-                </li>
-                <li>
-                    <h3 >50%</h3>
-                    <p >Thời gian quản lý tiết kiệm được</p>
-                </li>
-            </ul>
-        </section>
+       <section
+    id="so-lieu"
+    class="section"
+    aria-labelledby="so-lieu-title"
+>
+    <div class="text-center">
+        <h2
+            id="so-lieu-title"
+            class="font-display text-3xl font-bold text-brand-600"
+        >
+            Những con số ấn tượng
+        </h2>
+    </div>
+
+    <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <li class="card text-center">
+            <h3 class="font-display text-4xl font-bold text-brand-600">
+                99.9%
+            </h3>
+            <p class="mt-2 text-muted">
+                Độ chính xác tồn kho
+            </p>
+        </li>
+
+        <li class="card text-center">
+            <h3 class="font-display text-4xl font-bold text-brand-600">
+                10,000+
+            </h3>
+            <p class="mt-2 text-muted">
+                Đơn hàng xử lý mỗi ngày
+            </p>
+        </li>
+
+        <li class="card text-center">
+            <h3 class="font-display text-4xl font-bold text-brand-600">
+                50%
+            </h3>
+            <p class="mt-2 text-muted">
+                Thời gian quản lý tiết kiệm được
+            </p>
+        </li>
+    </ul>
+</section>
 
         <!-- 6. CẢM NHẬN -->
-        <section>
-            <h2>Khách hàng nói gì về chúng tôi</h2>
-            <ul >
-                <li>
-                    <blockquote>
-                        <p >"Phần mềm giúp kho hàng của chúng tôi giảm thiểu tối đa tình trạng thất thoát."</p>
-                    </blockquote>
-                    <p>— Nguyễn Văn A, Giám đốc Chuỗi Bán Lẻ A</p>
-                </li>
-                <li >
-                    <blockquote>
-                        <p >"Giao diện trực quan, nhân viên kho chỉ mất 15 phút để thành thạo sử dụng."</p>
-                    </blockquote>
-                    <p >— Trần Thị B, Quản lý Vận hành</p>
-                </li>
-            </ul>
-        </section>
+       <section
+    id="cam-nhan"
+    class="section"
+    aria-labelledby="cam-nhan-title"
+>
+    <div class="text-center">
+        <h2
+            id="cam-nhan-title"
+            class="font-display text-3xl font-bold text-brand-600"
+        >
+            Khách hàng nói gì về chúng tôi
+        </h2>
+    </div>
 
+    <ul class="mt-10 grid gap-6 lg:grid-cols-2">
+        <li class="card">
+            <blockquote>
+                <p class="text-lg text-muted">
+                    "Phần mềm giúp kho hàng của chúng tôi giảm thiểu tối đa
+                    tình trạng thất thoát."
+                </p>
+            </blockquote>
+
+            <p class="mt-4 font-medium">
+                — Nguyễn Văn A, Giám đốc Chuỗi Bán Lẻ A
+            </p>
+        </li>
+
+        <li class="card">
+            <blockquote>
+                <p class="text-lg text-muted">
+                    "Giao diện trực quan, nhân viên kho chỉ mất 15 phút để
+                    thành thạo sử dụng."
+                </p>
+            </blockquote>
+
+            <p class="mt-4 font-medium">
+                — Trần Thị B, Quản lý Vận hành
+            </p>
+        </li>
+    </ul>
+</section>
         <!-- 7. BẢNG GIÁ -->
-        <section >
-            <h2>Bảng giá dịch vụ</h2>
-            <ul >
-                <li >
-                    <div>
-                        <h3 >Gói Cơ Bản</h3>
-                        <p >199,000 VNĐ <span class="text-base font-normal text-gray-500">/ tháng</span></p>
-                        <ul >
-                            <li>Quản lý tối đa 1,000 sản phẩm</li>
-                            <li>1 Tài khoản quản lý</li>
-                            <li>Hỗ trợ qua Email</li>
-                        </ul>
-                    </div>
-                    <button >Đăng ký Gói Cơ Bản</button>
-                </li>
-                <li >
-                    <div>
-                        <h3 >Gói Chuyên Nghiệp</h3>
-                        <p >499,000 VNĐ <span >/ tháng</span></p>
-                        <ul >
-                            <li>Quản lý không giới hạn sản phẩm</li>
-                            <li>5 Tài khoản quản lý</li>
-                            <li>Hỗ trợ 24/7</li>
-                        </ul>
-                    </div>
-                    <button >Đăng ký Gói Chuyên Nghiệp</button>
-                </li>
-            </ul>
-        </section>
+       <section
+    id="bang-gia"
+    class="section"
+    aria-labelledby="bang-gia-title"
+>
+    <div class="text-center">
+        <h2
+            id="bang-gia-title"
+            class="font-display text-3xl font-bold text-brand-600"
+        >
+            Bảng giá dịch vụ
+        </h2>
+
+        <p class="mt-3 text-muted">
+            Chọn gói phù hợp với quy mô doanh nghiệp của bạn.
+        </p>
+    </div>
+
+    <ul class="mt-10 grid gap-8 lg:grid-cols-2">
+        <li class="card flex flex-col">
+            <div>
+                <span class="badge">
+                    Cơ bản
+                </span>
+
+                <h3 class="mt-4 font-display text-2xl font-bold">
+                    Gói Cơ Bản
+                </h3>
+
+                <p class="mt-4 text-3xl font-bold text-brand-600">
+                    199,000 VNĐ
+                    <span class="text-base font-normal text-muted">
+                        / tháng
+                    </span>
+                </p>
+
+                <ul class="mt-6 space-y-3 text-muted">
+                    <li>✓ Quản lý tối đa 1,000 sản phẩm</li>
+                    <li>✓ 1 tài khoản quản lý</li>
+                    <li>✓ Hỗ trợ qua Email</li>
+                </ul>
+            </div>
+
+            <button type="button" class="btn btn-primary mt-8 w-full">
+                Đăng ký Gói Cơ Bản
+            </button>
+        </li>
+
+        <li class="card flex flex-col border-brand-600">
+            <div>
+                <span class="badge">
+                    Phổ biến
+                </span>
+
+                <h3 class="mt-4 font-display text-2xl font-bold">
+                    Gói Chuyên Nghiệp
+                </h3>
+
+                <p class="mt-4 text-3xl font-bold text-brand-600">
+                    499,000 VNĐ
+                    <span class="text-base font-normal text-muted">
+                        / tháng
+                    </span>
+                </p>
+
+                <ul class="mt-6 space-y-3 text-muted">
+                    <li>✓ Quản lý không giới hạn sản phẩm</li>
+                    <li>✓ 5 tài khoản quản lý</li>
+                    <li>✓ Hỗ trợ 24/7</li>
+                </ul>
+            </div>
+
+            <button type="button" class="btn btn-primary mt-8 w-full">
+                Đăng ký Gói Chuyên Nghiệp
+            </button>
+        </li>
+    </ul>
+
+    <!-- Sẽ được mở rộng thành bảng comparison ở pricing.html -->
+</section>
 
         <!-- 8. CÂU HỎI THƯỜNG GẶP -->
-        <section >
-            <h2 >Câu hỏi thường gặp</h2>
-            <ul >
-                <li >
-                    <h3 >Tôi có được dùng thử miễn phí không?</h3>
-                    <p >Có, bạn được trải nghiệm đầy đủ tính năng miễn phí trong vòng 14 ngày.</p>
-                </li>
-                <li >
-                    <h3 >Dữ liệu của tôi có được bảo mật không?</h3>
-                    <p >Hệ thống cam kết mã hóa và bảo mật dữ liệu tuyệt đối theo tiêu chuẩn quốc tế.</p>
-                </li>
-            </ul>
-        </section>
+        <section
+    id="faq"
+    class="section"
+    aria-labelledby="faq-title"
+>
+    <div class="text-center">
+        <h2
+            id="faq-title"
+            class="font-display text-3xl font-bold text-brand-600"
+        >
+            Câu hỏi thường gặp
+        </h2>
+    </div>
+
+    <ul class="mx-auto mt-10 max-w-3xl space-y-4">
+        <li class="card">
+            <h3 class="font-display text-lg font-semibold">
+                Tôi có được dùng thử miễn phí không?
+            </h3>
+
+            <p class="mt-2 text-muted">
+                Có, bạn được trải nghiệm đầy đủ tính năng miễn phí
+                trong vòng 14 ngày.
+            </p>
+        </li>
+
+        <li class="card">
+            <h3 class="font-display text-lg font-semibold">
+                Dữ liệu của tôi có được bảo mật không?
+            </h3>
+
+            <p class="mt-2 text-muted">
+                Hệ thống cam kết mã hóa và bảo mật dữ liệu tuyệt đối
+                theo tiêu chuẩn quốc tế.
+            </p>
+        </li>
+
+        <li class="card">
+            <h3 class="font-display text-lg font-semibold">
+                Tôi có thể thanh toán bằng hình thức nào?
+            </h3>
+
+            <p class="mt-2 text-muted">
+                Bạn có thể thanh toán bằng các phương thức được hỗ trợ
+                trong quá trình đăng ký gói dịch vụ.
+            </p>
+        </li>
+    </ul>
+</section>
 
         <!-- 9. CTA -->
-        <section >
-            <h2>Sẵn sàng tối ưu hóa kho hàng của bạn?</h2>
-            <p >Trải nghiệm ngay hôm nay để nhận ưu đãi giảm 20% cho năm đầu tiên.</p>
-            <div >
-                <button >Đăng ký dùng thử ngay</button>
-                <a href="#">Liên hệ tư vấn</a>
-            </div>
-        </section>
+      <section class="section">
+    <div class="rounded-card bg-brand-600 px-6 py-12 text-center text-white sm:px-10">
+        <h2 class="font-display text-3xl font-bold sm:text-4xl">
+            Sẵn sàng tối ưu hóa kho hàng của bạn?
+        </h2>
 
+        <p class="mx-auto mt-4 max-w-2xl text-white/80">
+            Trải nghiệm ngay hôm nay để nhận ưu đãi giảm 20%
+            cho năm đầu tiên.
+        </p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+           <button
+    type="button"
+    class="btn bg-white text-brand-600 hover:bg-brand-50"
+>
+    Đăng ký dùng thử ngay
+</button>
+
+           <a
+    href="contact.html"
+    class="btn btn-on-brand"
+>
+    Liên hệ tư vấn
+</a>
+        </div>
+    </div>
+</section>
     </main>
 
     <!-- 10. FOOTER -->
-    <footer>
-        <div >
-            <p>© 2026 Thực Hành Thiết Kế Web. Tất cả quyền được bảo lưu.</p>
-            <nav >
-                <ul >
-                    <li><a href="#" class="hover:text-brand-600">Điều khoản sử dụng</a></li>
-                    <li><a href="#" class="hover:text-brand-600">Chính sách bảo mật</a></li>
-                    <li><a href="#" class="hover:text-brand-600">Liên hệ</a></li>
-                </ul>
-            </nav>
+  <footer class="border-t border-line bg-surface dark:border-line-invert dark:bg-surface-dark">
+    <div class="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div>
+            <a
+                href="#"
+                class="font-display text-xl font-bold text-brand-600"
+            >
+                LogoBrand
+            </a>
+
+            <p class="mt-3 text-sm text-muted">
+                Giải pháp quản lý hàng hóa dành cho doanh nghiệp nhỏ.
+            </p>
         </div>
-    </footer>
+
+        <div>
+            <h2 class="font-semibold">
+                Sản phẩm
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="#tinh-nang" class="hover:text-brand-600">
+                        Tính năng
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#bang-gia" class="hover:text-brand-600">
+                        Bảng giá
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Hỗ trợ
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="#faq" class="hover:text-brand-600">
+                        Hỏi đáp
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="hover:text-brand-600">
+                        Liên hệ
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="font-semibold">
+                Pháp lý
+            </h2>
+
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+                <li>
+                    <a href="#" class="hover:text-brand-600">
+                        Điều khoản sử dụng
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="hover:text-brand-600">
+                        Chính sách bảo mật
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="border-t border-line">
+        <div class="mx-auto max-w-6xl px-5 py-5">
+            <p class="text-sm text-muted">
+                © 2026 Thực Hành Thiết Kế Web. Tất cả quyền được bảo lưu.
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script src="./js/main.js"></script>
 </body>
 </html>
 
