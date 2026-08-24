@@ -1,3 +1,9 @@
+Link deploy : https://2551050253y-spec.github.io/tkw_2551050253_Y/
+
+
+
+
+
 Sản phầm: quản lý hàng hóa nhỏ
  
 Màu thương hiệu:
